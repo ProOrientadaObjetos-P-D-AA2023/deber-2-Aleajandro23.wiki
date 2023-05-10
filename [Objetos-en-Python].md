@@ -1,1 +1,1 @@
-dsfsdfsd
+En Python, los objetos son instancias de una clase que encapsulan datos y funcionalidades relacionadas
